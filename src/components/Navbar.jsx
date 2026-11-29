@@ -7,11 +7,17 @@ import ToggleTheme from './ToggleTheme';
 
 function Navbar() {
     const { token ,setToken} = useContext(AdminContext);
+    const {dtoken ,setDtoken}=useContext(DoctorContext);
     const navigate=useNavigate();
     const logout=()=>{
         navigate('/')
-        token && setToken('')
+       if(token){
+          token && setToken('')
         token && localStorage.removeItem('token')
+        }else{
+          dtoken && setDtoken('')
+          dtoken && localStorage.removeItem('dtoken')
+        }
     }
 
   return (
