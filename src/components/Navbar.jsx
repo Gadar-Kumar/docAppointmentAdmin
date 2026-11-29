@@ -1,6 +1,7 @@
 import React from 'react'
 import { assets } from '../assets/assets_admin/assets'
 import { useContext } from 'react';
+import { DoctorContext } from '../context/DoctorContext';
 import { AdminContext } from '../context/AdminContext';
 import {useNavigate} from 'react-router-dom'
 import ToggleTheme from './ToggleTheme';
